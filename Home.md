@@ -11,4 +11,6 @@ Installed Remote Tools for Visual Studio 2015 Update 2 (x64) with hope I could r
 
 Searching around, documentation suggests machine needs an IP address, and that I need to download and deploy the ARM version on the remote machine.
 
-My desktop is discovered in the properties page for the project I accept it, run on remote machine  get Deploy Started message
+My desktop is discovered in the properties page for the project I accept it, run on remote machine  get Deploy Started message.
+
+Package stays in deploy mode.  Rebooted machine same behavior.  
