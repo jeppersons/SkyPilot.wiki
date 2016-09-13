@@ -4,3 +4,7 @@ This is my attempt to develop a viable development environment Work & Home on Vi
 
 Work is a Windows 7 machine
 Home is a Windows 10 machine 
+
+I read the Bob Tabor Windows 10 development for Absolute Beginners into Visual Studio (session 49 xBindDataExample) 
+
+Installed Remote Tools for Visual Studio 2015 Update 2 (x64) with hope I could run the package with my Phone attached (as the Remote machine)
