@@ -14,3 +14,9 @@ Searching around, documentation suggests machine needs an IP address, and that I
 My desktop is discovered in the properties page for the project I accept it, run on remote machine  get Deploy Started message.
 
 Package stays in deploy mode.  Rebooted machine same behavior.  
+
+@Home (9/13) I found a page that actually covered the Hyper-V on Windows 10.  
+* Did not require access to BIOS
+* Did require upgrade to Windows 10 Pro
+Once Hyper-v was running I was able to run emulators AND deploy to Windows Phone   YEAH!
+
