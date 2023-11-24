@@ -1,5 +1,5 @@
-Welcome to the SkyPilot wiki!
-
+``Welcome to the SkyPilot wiki!
+[testing testing ](https://chat.openai.com/c/1089cb24-3241-4579-8525-822730cda140)
 This is my attempt to develop a viable development environment Work & Home on Visual Studio Community 2015 so I can develop Universal Windows Apps interfaced to Cortana. 
 
 Work is a Windows 7 machine
