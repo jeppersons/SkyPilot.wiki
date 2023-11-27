@@ -1,17 +1,7 @@
 `Welcome to the SkyPilot wiki!
 [testing testing ](https://chat.openai.com/c/1089cb24-3241-4579-8525-822730cda140)
 This is my attempt to develop a viable development environment Work & Home on Visual Studio Community 2015 so I can develop Universal Windows Apps interfaced to Cortana. 
-
-Work is a Windows 7 machine
-Home is a Windows 10 machine 
-
-I read the Bob Tabor Windows 10 development for Absolute Beginners into Visual Studio (session 49 xBindDataExample) 
-
-Installed Remote Tools for Visual Studio 2015 Update 2 (x64) with hope I could run the package with my Phone attached (as the Remote machine)
-
-Searching around, documentation suggests machine needs an IP address, and that I need to download and deploy the ARM version on the remote machine.
-
-My desktop is discovered in the properties page for the project I accept it, run on remote machine  get Deploy Started message.
+ my Phone attached (as the Remote machine)
 
 Try this:
 
