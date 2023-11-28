@@ -91,11 +91,17 @@ Asking the Right Question
 
 
 
-APPEDIX 
-Things to think about when expanding.
+## APPEDIX 
+Things to think about when expanding
+    --Wanted to deliver solid-bare bones solution, but there are necsities to consider
 Adding a larger storage device
-On a machine
-On the router 
+* On a machine
+* On the router
+
+_[IP Problem Description](https://1drv.ms/v/s!ArdoWjULFOXLhMlStl9UymXynPWpiA?e=ASbhRI)_
+
 Fixing IP addresses
-Subnetting for fun and profit 
-Automated backups
+
+* Subnetting for fun and profit 
+
+### Automated backups
