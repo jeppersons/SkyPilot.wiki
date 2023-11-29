@@ -21,6 +21,7 @@ THEN its all about 'Context' and 'Security'
 
 *WE NEED COOKIES	
 > Making it ‘safe’ for Commerce
+We can't foget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=Enigma_machine&oldid=1186861859)
 * SIDs to CRYPTO
 
 ## CERN and Al Gore’s Internet
