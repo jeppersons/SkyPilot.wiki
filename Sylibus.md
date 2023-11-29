@@ -1,59 +1,82 @@
-## Establishing your entity
-Its all about context 
-Secirity
-* WHAT YOU CAN SEE AND DO
-You’re a Virtual Machine
-* Perform services ,answer questions. 
-* YOU COULD BE ATARI v1.
+**# ## Establishing your Entity**
+
+
+Its all about 'Context' and 'Security'
+> > ### WHERE YOU ARE _
+> > ### WHAT YOU CAN SEE and, _
+> > ### WHAT YOU CAN DO_
+
+## You’re a Virtual Machine
+
+* Perform Services
+* Answer questions
+* Be what you want to be
+* _`You can even be ab ATARI v1._`_
+
 ## WHAT WE WANT
 ### Isolation in our SHELL
 * Across time 
 * Control our resources.
-* Local libries
+* Local libaries  --we want be small, move fast
 
 
-# What the Internet Offers
+# What the Internet Offers us
 
-* A Bombed out reliability – Those Military Years & ARPNET
+* A Bombed out relility – Those Military Years & ARPNET
 * Packet routing 
 * Protocols
-* But it’s Stateless.
-* Cookies	
-Making it ‘safe’ for commerce
+> _*** But it’s Stateless.**_
+*WE NEED COOKIES	
+> Making it ‘safe’ for Commerce
 * SIDS to CRYPTO
-CERN and Al Gore’s Internet
-# What we’ve Built – The ISO Model
+
+## CERN and Al Gore’s Internet
+
+# Here's What we’ve Built – The ISO Model
 * The Giant killer
+
 What is a Computer?
 * CPU
 * Memory
 * Storage 
 * Bus
-Put a Shell Around it and Clone it!
-Off into the clouds
-To Infinity and Beyond
-‘Choose’ YOUR Environment and STAY in your lane.
-Send and Receive Protocols
-HTTP, FTP, SMPT . . .
-Listening
-Ports and Firewalls
 
-The Architecture
-* Client/Server? 
-* I’m an old fart.
+Put a Shell Around it!!!
+ and Clone it!
+
+* Off into the clouds
+* To Infinity and Beyond
+
+# # ‘Choose’ YOUR Environment and STAY in your lane.
+* Send and Receive Protocols
+* HTTP, FTP, SMPT . . .
+* Listening
+* Ports and Firewalls
+
+# The Architecture
+## Client/Server? 
+* I’m just an old fart.
+***
+
 Services as virtual machines 
 * What services do we want?
 * What we’re selling
 * What we’re about
+
 SOAP
+
 Documentation 
 SIDEBAR
-Keeping our Shell in tight spots. And the Registry 
+Keeping our Shell running in tight spots.
+and leaving our shell behind
+
+ And the Registry 
+
 Features (or methods)
 Transaction processing 
 feeding the log file beast
 bulk transfer – replication
-Put on a BOW? 
+Put on a BOW on it by saving your cursers 
 Control our appearance and security.
 Call out the Hounds.
 Clones and Scaling
@@ -62,14 +85,34 @@ Into the clouds
 Your Sandbox
 Development & Testing Environment 
 Two Computers and a Router
-Building a space program and the Cast of Characters 
-Bruins Altimeter
+
+Building a space program
+* Bruins Altimeter
+
+Meet our Cast of Characters 
+You can't tell the players without a program.  
+
+> > > I use nick names for different concepts and and to develop the different roles they play.
+
+> > > > **_Consider this a primer for most of the other material _**
+> > > > ***
+
+
 KISS - Plug & Play ?
-QWIIC connectors on service providers 
+* Devices with QWIIC connectors are used to avoid prototyping and wiring issues.  
+* That leaves you 16 bins (I only take four)
+* WE ARE JUST ABOUT DATA  
 
+WE JUST NEED THE SERVICE TO 
 
+> > # PHONE HOME
 
+STREAMING TO THE SQL SERVICE
 
+MORE MORE
+
+LIBRAIRES AND FILE STUCTURES HAVE TO BE RIGHT
+     TO MOVE TO A NEW MACHINE
 
 Backups
 DD
@@ -88,7 +131,9 @@ Drawing lines in the mush
 Fun with Pivot Tables
 EXCEL 
 
-Asking the Right Question
+AI as a development partner
+
+> ## In the end it's about Asking the Right Question
 
 
 
