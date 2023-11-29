@@ -105,17 +105,23 @@ Overview of the Lab Environment
 Two Computers and a Router
 
 ## What's the goal here
-We need to have a clear picture of libraries and file structures if we are port the right ones to a new machine
-* NO more fudging!  (adding libraries until the 'Not found' errors go away)
-* Protocals, web services, buffering
-* Security, ports and firewalls 
+We need to have a clear picture of libraries and file structures -- if we are port the right stuff to a new machine
+* NO more fudging!  (just adding libraries until the 'Not Found' errors go away)
+* Protocols, Web Services & buffering
+* The Security Shell, ports and firewalls
+Replicating folders, libraries, profiles
 
-The Lab Environment re-enforces structues, security, via naming conventions and analogies 
+The Lab Environment re-enforces structures, security, via naming conventions and analogies 
+> * de-gobbledygooking the technical details
+
 
 Building a space program
 * Bruins Altimeter
-Take the same services and deploy to differing environment
-Clone and re-deploy
+
+NOW Take the same services and deploy to differing environment like a drown 
+
+Clone and re-deploy that
+
 ### A cluster of Drowns
 
 Meet our Cast of Characters 
@@ -125,7 +131,7 @@ Meet our Cast of Characters
 
 > > > I use nick names for different concepts and and to develop the different roles they play.
 
-> > > > **_Consider this a primer for most of the other material _**
+> > > > **_Consider this as a primer for most of the other material _**
 > > > > ***
 
 
@@ -143,7 +149,7 @@ STREAMING TO THE SQL SERVICE
 MORE MORE
 
 LIBRAIRES AND FILE STUCTURES HAVE TO BE RIGHT
-     TO MOVE TO A NEW MACHINE
+     IF WE ARE TO MOVE TO A NEW MACHINE
 
 Backups
 DD
@@ -157,13 +163,21 @@ Come to love log files
 Strange Bedfellows we've Created
 APPS are displaced not upgraded. 
  What’s your hit rate?
+      but they may always be around too
 Concatenated Library Structures
+     The heart an soul of QA & testing in the big bad world
+
 Drawing lines in the mush 
 
-Fun with Pivot Tables
-EXCEL 
+Fun with Pivot Tables and the Virtual Data Structure
 
-AI as a development partner
+    that IS the internet
+
+          that IS driving our economy
+          that IS training our AIs
+
+
+Having AI as your development partner
 
 > ## In the end it's about Asking the Right Question
 
