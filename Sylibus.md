@@ -13,6 +13,7 @@ You’re a Virtual Machine
 
 
 # What the Internet Offers
+
 * A Bombed out reliability – Those Military Years & ARPNET
 * Packet routing 
 * Protocols
@@ -98,9 +99,11 @@ Adding a larger storage device
 * On a machine
 * On the router
 
-_[IP Problem Description](https://1drv.ms/v/s!ArdoWjULFOXLhMlStl9UymXynPWpiA?e=ASbhRI)_
+* _[IP Problem Description](https://1drv.ms/v/s!ArdoWjULFOXLhMlStl9UymXynPWpiA?e=ASbhRI)_
 
-Fixing IP addresses
+* [Ways to address it](https://clipchamp.com/watch/UGLLEE6Ro6e)
+
+* Fixing IP addresses
 
 * Subnetting for fun and profit 
 
