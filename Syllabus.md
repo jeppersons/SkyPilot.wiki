@@ -24,11 +24,14 @@ THEN its all about 'Context' and 'Security'
 * SIDS to CRYPTO
 
 ## CERN and Al Gore’s Internet
+      A backgrounder on IP addressing, subnets, protocols and global influences 
 
-# Here's What we’ve Built – The ISO Model
-* The Giant killer
+  
+**# # Here's What we’ve Built – The ISO Model**
+The best minds of a generation 
+The Giant killer  -  IBM,Novel . . .
 
-Our layers of interest
+Focus on Our layers
 * APPS 
 * SESSIONS 
 * TRANSPORT
@@ -36,7 +39,7 @@ Our layers of interest
 _*** Taking the dive! **_
 _*** Put a shell around it**_
 _*** Clone it**_
-
+Hop on the cloud!
 
 What is a Computer anyway?
 * CPU
@@ -56,7 +59,7 @@ Put a Shell Around it!!!
 * Control our resources.
 * Local libaries  --we want be small, move fast
 
-# # ‘Choose’ YOUR Environment and STAY in your lane.
+# # ‘Choose’ YOUR Environment and BUT STAY in your lane.
 * Send and Receive Protocols
 * HTTP, FTP, SMPT . . .
 * Listening
@@ -101,11 +104,22 @@ Call out the Hounds.
 Overview of the Lab Environment 
 Two Computers and a Router
 
+## What's the goal here
+We need to have a clear picture of libraries and file structures if we are port the right ones to a new machine
+* NO more fudging!  (adding libraries until the 'Not found' errors go away)
+* Protocals, web services, buffering
+* Security, ports and firewalls 
+
+The Lab Environment re-enforces structues, security, via naming conventions and analogies 
+
 Building a space program
 * Bruins Altimeter
+Take the same services and deploy to differing environment
+Clone and re-deploy
+### A cluster of Drowns
 
 Meet our Cast of Characters 
-You can't tell the players without a program.  
+> You can't tell the players without a program.  
 
 > > > I use nick names for different concepts and and to develop the different roles they play.
 
@@ -138,11 +152,12 @@ The Great Registry in the Sky - github
 Vertical vs. Horizontal databases
 Come to love log files
 
-Strange Bedfellows 
+Strange Bedfellows we've Created
 APPS are displaced not upgraded. 
  What’s your hit rate?
 Concatenated Library Structures
 Drawing lines in the mush 
+
 Fun with Pivot Tables
 EXCEL 
 
@@ -154,7 +169,7 @@ AI as a development partner
 
 ## APPEDIX 
 Things to think about when expanding
-    --Wanted to deliver solid-bare bones solution, but there are necsities to consider
+    --Wanted to deliver solid bare-bones solution, but there are necessities to consider
 Adding a larger storage device
 * On a machine
 * On the router
