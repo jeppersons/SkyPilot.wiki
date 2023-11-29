@@ -1,6 +1,5 @@
 **# ## Establishing your Entity**
 
-
 Its all about 'Context' and 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
@@ -12,13 +11,6 @@ Its all about 'Context' and 'Security'
 * Answer questions
 * Be what you want to be
 * _`You can even be an ATARI v1._`_
-
-## WHAT WE WANT
-### Isolation in our SHELL
-* Across time 
-* Control our resources.
-* Local libaries  --we want be small, move fast
-
 
 # What the Internet Offers us
 
@@ -36,19 +28,33 @@ Its all about 'Context' and 'Security'
 # Here's What we’ve Built – The ISO Model
 * The Giant killer
 
+Our layers of interest
+* APPS 
+* SESSIONS 
+* TRANSPORT
+
+_*** Taking the dive! **_
+_*** Put a shell around it**_
+_*** Clone it**_
 
 
-What is a Computer?
+What is a Computer anyway?
 * CPU
 * Memory
 * Storage 
 * Bus
 
 Put a Shell Around it!!!
- and Clone it!
+      and Clone it!
 
 * Off into the clouds
 * To Infinity and Beyond
+
+## WHAT WE WANT
+### Isolation in our SHELL
+* Across time 
+* Control our resources.
+* Local libaries  --we want be small, move fast
 
 # # ‘Choose’ YOUR Environment and STAY in your lane.
 * Send and Receive Protocols
@@ -153,6 +159,6 @@ Adding a larger storage device
 
 * Fixing IP addresses
 
-* Subnetting for fun and profit 
+## * Subnetting for fun and profit 
 
 ### Automated backups
