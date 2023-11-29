@@ -75,11 +75,15 @@ Services as virtual machines
 SOAP
 
 Documentation 
-SIDEBAR
-Keeping our Shell running in tight spots.
-and leaving our shell behind
 
- And the Registry 
+GET SMALL
+Running in tight spots and leaving your shell behind
+
+THE REGISTRIES
+
+WHAT WE WHAT
+
+WHAT WE CAN DO
 
 Features (or methods)
 Transaction processing 
@@ -87,12 +91,14 @@ feeding the log file beast
 bulk transfer – replication
 Put on a BOW on it by saving your cursers 
 Control our appearance and security.
+
 Call out the Hounds.
-Clones and Scaling
-Load balancing
-Into the clouds 
-Your Sandbox
-Development & Testing Environment 
+* Clones and Scaling
+* Load balancing
+* Into the clouds 
+* Your Sandbox
+
+Overview of the Lab Environment 
 Two Computers and a Router
 
 Building a space program
@@ -109,7 +115,7 @@ You can't tell the players without a program.
 
 KISS - Plug & Play ?
 * Devices with QWIIC connectors are used to avoid prototyping and wiring issues.  
-* That leaves you 16 bins (I only take four)
+* That leaves you 16 pins (I only take four)
 * WE ARE JUST ABOUT DATA  
 
 WE JUST NEED THE SERVICE TO 
