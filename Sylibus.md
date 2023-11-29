@@ -26,6 +26,7 @@ Its all about 'Context' and 'Security'
 * Packet routing 
 * Protocols
 > _*** But it’s Stateless.**_
+
 *WE NEED COOKIES	
 > Making it ‘safe’ for Commerce
 * SIDS to CRYPTO
@@ -34,6 +35,8 @@ Its all about 'Context' and 'Security'
 
 # Here's What we’ve Built – The ISO Model
 * The Giant killer
+
+
 
 What is a Computer?
 * CPU
