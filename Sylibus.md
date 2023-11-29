@@ -11,7 +11,7 @@ Its all about 'Context' and 'Security'
 * Perform Services
 * Answer questions
 * Be what you want to be
-* _`You can even be ab ATARI v1._`_
+* _`You can even be an ATARI v1._`_
 
 ## WHAT WE WANT
 ### Isolation in our SHELL
