@@ -1,6 +1,6 @@
-**# ## Establishing your Entity**
+**# ## Establish your Entity**
 
-Its all about 'Context' and 'Security'
+THEN its all about 'Context' and 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
 > > ### WHAT YOU CAN DO_
