@@ -21,7 +21,7 @@ THEN its all about 'Context' and 'Security'
 
 *WE NEED COOKIES	
 > Making it ‘safe’ for Commerce
-* SIDS to CRYPTO
+* SIDs to CRYPTO
 
 ## CERN and Al Gore’s Internet
       A backgrounder on IP addressing, subnets, protocols and global influences 
