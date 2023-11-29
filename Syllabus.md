@@ -121,6 +121,8 @@ Clone and re-deploy
 Meet our Cast of Characters 
 > You can't tell the players without a program.  
 
+![the-three-amigos-thumb-1200w](https://github.com/jeppersons/SkyPilot/assets/21340984/baa5ba90-0b2a-44b9-bb3e-6028f8741410)
+
 > > > I use nick names for different concepts and and to develop the different roles they play.
 
 > > > > **_Consider this a primer for most of the other material _**
