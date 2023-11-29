@@ -68,7 +68,7 @@ Put a Shell Around it!!!
 
 # The Architecture
 ## Client/Server? 
-* I’m just an old fart.
+* I’m just an old fart.  Don't let my say that
 ***
 
 Services as virtual machines 
