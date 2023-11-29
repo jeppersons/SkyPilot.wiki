@@ -27,7 +27,9 @@ We can't foget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=E
 ## CERN and Al Gore’s Internet
       A backgrounder on IP addressing, subnets, protocols and global influences 
 
-  
+  [Arnie](https://chat.openai.com/share/470af3c4-0045-423d-915b-ebedaf12854d)
+
+
 **# # Here's What we’ve Built – The ISO Model**
 The best minds of a generation 
 The Giant killer  -  IBM,Novel . . .
@@ -158,8 +160,10 @@ Replicating Folders/Libraries
 Curl
 Librariy build out scripts. 
 The Great Registry in the Sky - github
+      <<a video here on moving an environment via github and look inside the requirements.txt>>
 Vertical vs. Horizontal databases
-Come to love log files
+      <<my rant on flipping your tables to rows>>
+Come to love your log files!
 
 Strange Bedfellows we've Created
 APPS are displaced not upgraded. 
@@ -167,6 +171,7 @@ APPS are displaced not upgraded.
       but they may always be around too
 Concatenated Library Structures
      The heart an soul of QA & testing in the big bad world
+            so try to think that way
 
 Drawing lines in the mush 
 
@@ -179,6 +184,9 @@ Fun with Pivot Tables and the Virtual Data Structure
 
 
 Having AI as your development partner
+> # I'm an old fart
+https://clipchamp.com/watch/yVCJEXBiMiM
+
 
 > ## In the end it's about Asking the Right Question
 
@@ -186,16 +194,20 @@ Having AI as your development partner
 
 ## APPEDIX 
 Things to think about when expanding
-    --Wanted to deliver solid bare-bones solution, but there are necessities to consider
+    --Wanted to deliver solid bare-bones solution, but there are necessities to consider:
+
 Adding a larger storage device
 * On a machine
 * On the router
+
+Configure your router
+* Fixing the IP addresses
 
 * _[IP Problem Description](https://1drv.ms/v/s!ArdoWjULFOXLhMlStl9UymXynPWpiA?e=ASbhRI)_
 
 * [Ways to address it](https://clipchamp.com/watch/UGLLEE6Ro6e)
 
-* Fixing IP addresses
+
 
 ## * Subnetting for fun and profit 
 
