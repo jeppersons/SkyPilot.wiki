@@ -1,4 +1,6 @@
 **# ## Establish your Entity**
+let's boot
+    <<it would be fun to find a youtube of a TTY tape reading a 'bootape', on a loop, w/noise>>
 
 THEN its all about 'Context' and 'Security'
 > > ### WHERE YOU ARE _
@@ -8,9 +10,9 @@ THEN its all about 'Context' and 'Security'
 ## You’re a Virtual Machine
 
 * Perform Services
-* Answer questions
+* Answer queries 
 * Be what you want to be
-* _`You can even be an ATARI v1._`_
+* _`You can even be an ATARI v1._`_ forever 
 
 # What the Internet Offers us
 
@@ -58,34 +60,54 @@ Put a Shell Around it!!!
 
 ## WHAT WE WANT
 ### Isolation in our SHELL
-* Across time 
+* Across Time and Space
 * Control our resources.
 * Local libaries  --we want be small, move fast
 
-# # ‘Choose’ YOUR Environment and BUT STAY in your lane.
+# # ‘Choose’ YOUR Environment and BUT --STAY in your lane.
 * Send and Receive Protocols
 * HTTP, FTP, SMPT . . .
 * Listening
 * Ports and Firewalls
-
 # The Architecture
 ## Client/Server? 
-* I’m just an old fart.  Don't let my say that
+* I’m just an old fart.  Don't let my say any of that
+    <<somehow work in visal of xxxx trying to get out of shell in LawnMowerman>>
+# The Architecture
+# The Architecture
+## Client/Server? 
+* I’m just an old fart.  Don't let my say any of that
+## Client/Server? 
+* I’m just an old fart.  Don't let my say any of that
+<<John Guilgoood from Rollerball  throw in some bubble memory>>
 ***
 
 Services as virtual machines 
 * What services do we want?
-* What we’re selling
-* What we’re about
+* What we’re selling  
 
-SOAP
+-- SERVICES
+   <<a video of an actual Gyroscope>>
 
+Now digitize it 
+   <<meet the MPU6050>>
+       <<clip explaining about how they query the weight of the molecules>> 
+  changing these vectors into usable data
+       [Data Modifications ](https://youtu.be/5f7fL9G8VsE)
+
+FINALLY What are we all about
+
+* SOAP
 Documentation 
 
-GET SMALL
+GET SMALL!
 Running in tight spots and leaving your shell behind
+      <gif of app loading in loop>
 
 THE REGISTRIES
+       GIT HUB
+          [Linking the world together](https://youtu.be/mJ-qvsxPHpY?si=sHqXORjHmHVHF6QF)
+           talk about building requiremnts.txt and how we use it. 
 
 WHAT WE WHAT
 
@@ -106,9 +128,10 @@ Call out the Hounds.
 
 Overview of the Lab Environment 
 Two Computers and a Router
+     <<moving camera video of NED, DUSTY, LUCKY>>
 
 ## What's the goal here
-We need to have a clear picture of libraries and file structures -- if we are port the right stuff to a new machine
+We need to have a clear picture of libraries and file structures -- if we are to port the right stuff to a new machine
 * NO more fudging!  (just adding libraries until the 'Not Found' errors go away)
 * Protocols, Web Services & buffering
 * The Security Shell, ports and firewalls
@@ -142,12 +165,16 @@ KISS - Plug & Play ?
 * Devices with QWIIC connectors are used to avoid prototyping and wiring issues.  
 * That leaves you 16 pins (I only take four)
 * WE ARE JUST ABOUT DATA  
+    * But I'm thinking we can port here to [PICO Bricks](https://youtu.be/MJG4vUXBX2Q?si=JP52H2MuzwX4qeeS)
 
-WE JUST NEED THE SERVICE TO 
+ALL WE JUST NEED IS TO HAVE OUR SERVICE 
 
 > > # PHONE HOME
 
-STREAMING TO THE SQL SERVICE
+STREAMING OUR SERVICE TO THE SQL SERVICE  
+
+--the MCP! Living in its own Shell
+   <<maybe an icon of cartman here>>
 
 MORE MORE
 
