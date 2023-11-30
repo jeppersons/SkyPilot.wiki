@@ -1,32 +1,35 @@
 **# `Welcome to the SkyPilot Wiki!**
 
-This is my attempt to develop a viable development environment to support the development of a lab environment to teach networking, security and cloud computing using Raspberry PIs.
+This is my attempt to develop a resource in support of the development of a lab environment for teaching:  networking, security and cloud computing using Raspberry PIs.
 
-For now, I am in the information gathering and research period and this is going to be just links and roughed-in ideas.  I am unfamiliar with git 
-and imagine once I figure it out I'll need to start over so this may be a temporary location. 
+For now, I am in the development/information gathering period and this is going to be mostly bookmarks and roughed-in ideas.  I am unfamiliar with git 
+and imagine once I figure it out- - -I'll need to start over: so this may be a temporary location. 
 
 ### Briefly
-Given three credit card sized/ educational computers and a mobile router, a lab is created to explore the various principles and challenges of cloud computing.  Individual devices are established as services and are self contained in 'virtual environments' or shells and begin reporting back to a SQL instance. 
+Given three credit card sized/ educational computers and a mobile router, a lab is created to explore the various principles and challenges of cloud computing.  Individual devices establish themselves as services, and are self contained in 'virtual environments' or shells as they begin reporting back to a SQL instance. 
 
-The goal is to target a STEM audience at various age groups and develop meaningful learning challenges within the environment. Deliver as Open Source as possible via these resources.
+The goal is to target this material to a STEM audience, at various age groups, and develop meaningful learning challenges within the environment. 
+
+And to deliver the materials free and as Open Source as possible.
 
 
-### The stated project goals of the materials is:
+### The stated project challenges are:
 ### 1.  to add several instances of services to a device 
 _`     We place chips on a rocket that capture GPS, Gyroscope, Accelerometer, Humidity, air pressure and launch it: to collect telemetry which is then  reported 'real time' back to a SQL instance for analysis.`_  
 
-### 2. The same service is then transferred to a second device and used to the pilot it.
-_`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone. We establish the service and then run a program that pilots it.`_
+### 2. The same service is then transferred to a second device and used to the pilot it. (Demonstrating the integrity of the developed service)
+
+_`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone. We establish the service on the new device and then run a program, using that data, to  pilot the drown.`_
 
 ### To further demonstrate scalability, we then clone the same service across multiple devices and simultaneously pilot a cluster of drowns.
 
-A secondary goal, is to avoid technical terms and hold to larger conceptional concepts through use of analogies and role playing.
+## A secondary goal, is to avoid technical terms and hold to larger conceptional concepts through use of analogies and role playing.
 
-   Thus our three computers are "The Three Amigos": Dusty, Lucky & Ned, and we discuss the services they need to supply to to meet our objectives.
+  > ###  Thus our three computers are "The Three Amigos": Dusty, Lucky & Ned, and we discuss the services they need to supply to to meet our objectives.
 
-We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud". 
+We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud" and scale out.
 
-A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most manor professions today from corporate Marketing Managers to Small Business owners. .  These topics, covered conceptually, avoiding technical terminology, should appeal to  a large audience 
+A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most manor professions today: from corporate Marketing Managers to Small Business owners. .  These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
 
 
 ## It's almost there  I Would love your help!
