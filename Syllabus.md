@@ -45,22 +45,17 @@ Focus on Our layers
 * SESSIONS 
 * TRANSPORT
 
-_*** Taking the dive! **_
+_*** Taking the BIG DIVE! **_
 _*** Put a shell around it**_
 _*** Clone it**_
 Hop on the cloud!
+* To Infinity and Beyond
 
 What is a Computer anyway?
 * CPU
 * Memory
 * Storage 
 * Bus
-
-Put a Shell Around it!!!
-      and Clone it!
-
-* Off into the clouds
-* To Infinity and Beyond
 
 ## WHAT WE WANT
 ### Isolation in our SHELL
@@ -77,13 +72,13 @@ Put a Shell Around it!!!
 ## Client/Server? 
 * I’m just an old fart.  Don't let my say any of that
     <<somehow work in visal of xxxx trying to get out of shell in LawnMowerman>>
-# The Architecture
+
+
 # The Architecture
 ## Client/Server? 
 * I’m just an old fart.  Don't let my say any of that
-## Client/Server? 
-* I’m just an old fart.  Don't let my say any of that
-<<John Guilgoood from Rollerball  throw in some bubble memory>>
+
+<<John Gielgud from Rollerball and throw in some of that good bubble Memory>>
 ***
 
 Services as virtual machines 
@@ -98,6 +93,8 @@ Now digitize it
        <<clip explaining about how they query the weight of the molecules>> 
   changing these vectors into usable data
        [Data Modifications ](https://youtu.be/5f7fL9G8VsE)
+  PP on MPU6050
+[Test PP slides](https://1drv.ms/p/s!ArdoWjULFOXLhMsKhL1HOruvOoUqTg?e=skmO5j)
 
 FINALLY What are we all about
 
