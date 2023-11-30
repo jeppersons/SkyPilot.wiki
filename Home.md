@@ -14,8 +14,8 @@ And to deliver the materials free and as Open Source as possible.
 
 
 ### The stated project challenges are:
-### 1.  to add several instances of services to a device 
-_`     We place chips on a rocket that capture GPS, Gyroscope, Accelerometer, Humidity, air pressure and launch it: to collect telemetry which is then  reported 'real time' back to a SQL instance for analysis.`_  
+### 1.  Attach several 'IoT' instances of services to a device 
+_`     We place several chips designed to measure properties like GPS, Gyroscope, Accelerometer, Humidity and Atmospheric pressure on a model rocket and launch it: to collect telemetry.  The data is collected and reported real-time by an instance of MySQL for analysis.`_  
 
 ### 2. The same service is then transferred to a second device and used to the pilot it. (Demonstrating the integrity of the developed service)
 
@@ -25,7 +25,7 @@ _`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone.
 
 ## A secondary goal, is to avoid technical terms and hold to larger conceptional concepts through use of analogies and role playing.
 
-  > ###  Thus our three computers are "The Three Amigos": Dusty, Lucky & Ned, and we discuss the services they need to supply to to meet our objectives.
+  > ###  Thus our three computers are "[The Three Amigos](https://www.imdb.com/title/tt0092086/?ref_=nv_sr_srsg_0_tt_8_nm_0_q_three%2520am)": Dusty, Lucky & Ned, and we discuss the services they need to supply to to meet our objectives.
 
 We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud" and scale out.
 
