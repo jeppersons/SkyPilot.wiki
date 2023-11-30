@@ -1,12 +1,24 @@
-**# ## Establish your Entity**
+### **Establish your Entity**
 
-let's bootstrap
+_**### let's bootstrap**_
+
 When I first started you had to first feed in the bootstrap tape 
 
-[This is atlest something](https://www.youtube.com/watch?v=KjgM3cpgiIk)
+    <<it would be fun to find a YouTube of a TTY reading a 'bootstrap' tape on a loop, w/noise>>
+
+                                  [Something close](https://www.youtube.com/watch?v=KjgM3cpgiIk)
+
+[This was my First Computer a PDP 8](https://www.youtube.com/watch?v=_lH_f7doHZ8)
+
+I named him HUGO
+
+16,000,000 bits   8 bit words   10,000 possible things period!
+ 
+     THAT WAS A LOT 
   
-    <<it would be fun to find a youtube of a TTY tape reading a 'bootape', on a loop, w/noise>>
-[something](https://www.youtube.com/watch?v=KjgM3cpgiIk)
+
+
+
 Once you up.   . . its all about 'Context'_ and_ 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
