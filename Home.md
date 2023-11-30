@@ -51,4 +51,7 @@ Here is where we are going  DROWNS AMD CLONES  (a PowerPoint test.)
 
 https://1drv.ms/p/s!ArdoWjULFOXLhMp7qtnWahVQP44cVw?e=nyV82t
 
+Internet Backgrounder - ISO - test
+[Slide show presented as .mp4](https://drive.google.com/file/d/1iSHDDqja3wXyuFs5P7PkyiOXOzVz6soL/view?usp=sharing)
+
 
