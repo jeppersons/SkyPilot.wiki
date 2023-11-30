@@ -12,7 +12,7 @@ When I first started you had to first feed in the bootstrap tape
 
 I named him HUGO
 
-16,000,000 bits   8 bit words   10,000 possible things period!
+16,000,000 bits   8 bit words   5,000 possible things . . .period!
  
      THAT WAS A LOT 
   
@@ -33,14 +33,16 @@ Once you up.   . . its all about 'Context'_ and_ 'Security'
 
 # What the Internet Offers us
 
-* A Bombed out relility – Those Military Years & ARPNET
+* A Bombed out reality – Those Military Years & ARPNET
+*         --the breaking-up of UNIX into the 'baby bells' 
 * Packet routing 
 * Protocols
+
 > _*** But it’s Stateless.**_
 
 *WE NEED COOKIES	
 > Making it ‘safe’ for Commerce
-We can't foget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=Enigma_machine&oldid=1186861859)
+We can't forget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=Enigma_machine&oldid=1186861859)
 * SIDs to CRYPTO
 
 ## CERN and Al Gore’s Internet
@@ -50,8 +52,9 @@ We can't foget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=E
 
 
 **# # Here's What we’ve Built – The ISO Model**
-The best minds of a generation 
-The Giant killer  -  IBM,Novel . . .
+* The best minds of a generation 
+* The Giant killer  -  IBM,Novel . . .
+
 [ISO model Power Point  ](https://1drv.ms/p/s!ArdoWjULFOXLhMsI0JreQwdAmxodsw?e=PxD3Io)
 
 Focus on Our layers
