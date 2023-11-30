@@ -4,7 +4,7 @@ let's bootstrap
 When I first started you had to first feed in the bootstrap tape 
   
     <<it would be fun to find a youtube of a TTY tape reading a 'bootape', on a loop, w/noise>>
-
+[something](https://www.youtube.com/watch?v=KjgM3cpgiIk)
 Once you up.   . . its all about 'Context'_ and_ 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
