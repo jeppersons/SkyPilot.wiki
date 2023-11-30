@@ -1,8 +1,11 @@
 **# ## Establish your Entity**
-let's boot
+
+let's bootstrap
+When I first started you had to first feed in the bootstrap tape 
+  
     <<it would be fun to find a youtube of a TTY tape reading a 'bootape', on a loop, w/noise>>
 
-THEN its all about 'Context' and 'Security'
+Once you up.   . . its all about 'Context'_ and_ 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
 > > ### WHAT YOU CAN DO_
@@ -35,6 +38,7 @@ We can't foget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=E
 **# # Here's What we’ve Built – The ISO Model**
 The best minds of a generation 
 The Giant killer  -  IBM,Novel . . .
+[ISO model Power Point  ](https://1drv.ms/p/s!ArdoWjULFOXLhMsI0JreQwdAmxodsw?e=PxD3Io)
 
 Focus on Our layers
 * APPS 
