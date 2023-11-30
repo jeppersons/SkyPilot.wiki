@@ -20,7 +20,15 @@ _`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone.
 
 ### To further demonstrate scalability, we then clone the same service across multiple devices and simultaneously pilot a cluster.
 
+A secondary goal is to avoid technical terms and hold to larger conceptional concepts through analogies as to their respective roles.   Thus our three computer are the Three Amigos Dusty, Luck & Ned, and we discuss the roles they need to play to meet our objects.
+
+We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would meet basic cloud computing standards. 
+
+A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in manor professions today.  These topics, covered conceptually, avoiding technical terminology, should appeal to  a large audience 
+
+
 ## It's almost there  Would love your help!
+
     
 ### Try this:
 
@@ -32,6 +40,7 @@ This is a link to CHATGPI session where I build out the envMPU and get the servi
 Try this 
 
 Here is where we are going  DROWNS AMD CLONES
+
 https://1drv.ms/p/s!ArdoWjULFOXLhMp7qtnWahVQP44cVw?e=nyV82t
 
 
