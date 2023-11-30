@@ -8,17 +8,21 @@ and imagine once I figure it out I'll need to start over so this may be a tempor
 ### Briefly
 Given three credit card sized/ educational computers and a mobile router, a lab is created to explore the various principles and challenges of cloud computing.  Individual devices are established as services and are self contained in 'virtual environments' or shells and begin reporting back to a SQL instance. 
 
-### The stated project objectives are to add several instances of services to a device 
+The goal is to target a STEM audience at various age groups and develop meaningful learning challenges within the environment. Deliver as Open Source as possible via these resources.
+
+
+### The stated project goals of the materials is:
+### 1.  to add several instances of services to a device 
 _`     We place chips on a rocket that capture GPS, Gyroscope, Accelerometer, Humidity, air pressure and launch in a rocket to collect telemetry which is reported 'real time' back to the SQL instance for analysis.`_  
 
-### The same services are then transferred to a second device to the pilot it.
-_`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone. We establish the service and then run a program on that device to pilot  it.`_
+### 2. The same services are then transferred to a second device to the pilot it.
+_`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone. We establish the service and then run a program than can pilot it.`_
 
-To further demonstrate scalability, we clone the same service across multiple devices and simultaneously pilot a cluster.
+### To further demonstrate scalability, we then clone the same service across multiple devices and simultaneously pilot a cluster.
 
-It's almost there  Would love your help!
+## It's almost there  Would love your help!
     
-Try this:
+### Try this:
 
 This is a link to CHATGPI session where I build out the envMPU and get the service running:
 
