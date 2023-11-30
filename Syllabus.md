@@ -2,6 +2,8 @@
 
 let's bootstrap
 When I first started you had to first feed in the bootstrap tape 
+
+[This is atlest something](https://www.youtube.com/watch?v=KjgM3cpgiIk)
   
     <<it would be fun to find a youtube of a TTY tape reading a 'bootape', on a loop, w/noise>>
 [something](https://www.youtube.com/watch?v=KjgM3cpgiIk)
