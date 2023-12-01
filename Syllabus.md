@@ -37,23 +37,32 @@ ANYWAY Once you're up. . . its all about 'Context'_ and_ 'Security'
 
 * A Bombed out reality – Those Military Years & ARPNET
 *         --the breaking-up of UNIX into the 'baby bells' 
-* Packet routing 
+* ROUTERS -- Packet routing
+     Do I go this way or that?
+            What's the fastest
+                DataStreams probably do get broken up.  
 * Protocols
+     What 'language' do I speak? 
+NOTES:         Maybe with the CERN link, deconstruct an address like smtp://mail.web.edu:5000/stuff
+               maybe even H, N, A, R, records meanings to router.
+         
+`        You're paying $10 a mouth for your phone's N record (16 bites?) in the cloud `
 
-> _*** But it’s Stateless.**_
+> _*** In the end:  IT'S STATELESS**_
 
-*WE NEED COOKIES	
-> Making it ‘safe’ for Commerce
-We can't forget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=Enigma_machine&oldid=1186861859)
+                            *WE NEED COOKIES	
+              > Making it ‘safe’ for Commerce
+                  We can't forget [The Enigma Machine](https://en.wikipedia.org/w/index.php?title=Enigma_machine&oldid=1186861859)
+
 * SIDs to CRYPTO
 
 ## CERN and Al Gore’s Internet
       A backgrounder on IP addressing, subnets, protocols and global influences 
-
+NOTES:  decompose an URL
   [Arnie](https://chat.openai.com/share/470af3c4-0045-423d-915b-ebedaf12854d)
 
 
-**# # Here's What we’ve Built – The ISO Model**
+**# # Here's What We’ve Built – The ISO Model**
 * The best minds of a generation 
 * The Giant killer  -  IBM,Novel . . .
 
