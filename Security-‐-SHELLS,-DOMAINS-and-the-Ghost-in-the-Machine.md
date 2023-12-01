@@ -9,5 +9,40 @@ Whats in our names?
 dusty@ghost
 /media/BKUP
 
+Particular emphasis that in our story the ghost is the shell or specifically a firewall.
+
+In the real world you hide any reference, but in our test\lab we leave it exposed as:
+
+\ghost
+-or-
+@ghost
+
+    [The Ghost in the Shell](https://www.imdb.com/title/tt1219827/?ref_=nv_sr_srsg_6_tt_8_nm_0_q_ghost%2520in%2520the%2520machine%2520)
+
+Because it is at the root of things it needs to be what we sign-on with
+
+In tern we create a SHELL or DOMAIN that is bascially in the 'Eye of the Storm'
+Where (hopefully) everything works and everything is accessable.
+
+We will be focusing on virtual machines -or- environments 
+so we can then a given environment choose your
+    env_
+
+and then set to work
+
+quickie link on re-pointing your editing tools like Thoney to run exclusively on the libries available within the environment (for testing)
 
 
+Deciding how to address is:
+  
+* Real or Virtual 
+* Absolute v. Relative (local)
+* in\out of the security shell
+      nasty tidbit DNS in router  (covered in niceties section)
+
+Demonstrate how, when one is coding an address in a script:
+One can navigate in the GUI, find it, look at the address  in the address line, and type or confirm script
+
+SIDE THOUGHTS 
+In certain age groups these could be homework assignments and test questions. 
+Or as a online questionnaire to re-enforce getting these decision points right and to confirm effectiveness of the presentation. 
