@@ -33,6 +33,11 @@ We explore File Structures, Security, Communication, Transport and logging, all 
 
 ### These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
 
+## SIDEBAR
+`   The latest release of the Pi operating system BOOKWORM is imposing virtual environments be a part of their development environment going forward.`
+            `Materials in this area need to be developed regardless. `
+
+
 
 ## It's almost there  I Would love your help!
 
@@ -40,6 +45,7 @@ We explore File Structures, Security, Communication, Transport and logging, all 
 **### Try this:**
 
 This is a link to a CHATGPI session where I build out the envMPU to get the service running for the MPU6050
+        **I like the look but you would never get clear documentation this way. 
 
 [MPU_service build](https://chat.openai.com/share/28a28d03-78a7-4bf2-b4f7-5bb2e785aaa9)
 
