@@ -15,12 +15,12 @@ I named him HUGO
 16,000,000 bits   8 bit words   2,500 possible object actions. . .period!
                                                but any storage cuts into that
  
-     THAT WAS A LOT THEN
+     ACTUALLY THAT WAS A LOT THEN
   
 
 
 
-ANYWAY Once you up.   . . its all about 'Context'_ and_ 'Security'
+ANYWAY Once you're up. . . its all about 'Context'_ and_ 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
 > > ### WHAT YOU CAN DO_
