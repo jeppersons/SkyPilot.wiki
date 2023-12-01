@@ -12,24 +12,25 @@ When I first started you had to first feed in the bootstrap tape
 
 I named him HUGO
 
-16,000,000 bits   8 bit words   5,000 possible things . . .period!
+16,000,000 bits   8 bit words   2,500 possible object actions. . .period!
+                                               but any storage cuts into that
  
-     THAT WAS A LOT 
+     THAT WAS A LOT THEN
   
 
 
 
-Once you up.   . . its all about 'Context'_ and_ 'Security'
+ANYWAY Once you up.   . . its all about 'Context'_ and_ 'Security'
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
 > > ### WHAT YOU CAN DO_
 
-## You’re a Virtual Machine
+## Imagine You’re a Virtual Machine in the Cloud
 
 * Perform Services
 * Answer queries 
-* Be what you want to be
-* _`You can even be an ATARI v1._`_ forever 
+* YOU CAN BE what you want to be
+* _`You can even be an ATARI v1.0   -----  forever -----   should you choose 
 
 # What the Internet Offers us
 
@@ -88,8 +89,8 @@ What is a Computer anyway?
 # The Architecture
 ## Client/Server? 
 * I’m just an old fart.  Don't let my say any of that
-    <<somehow work in visal of xxxx trying to get out of shell in LawnMowerman>>
-
+    <<somehow work in visual of trying to get out of the shell in LawnMowerman>>
+[Pinging ports](https://www.imdb.com/video/vi4119789849/?ref_=nv_sr_srsg_2_tt_8_nm_0_q_lawnmower)
 
 # The Architecture
 ## Client/Server? 
