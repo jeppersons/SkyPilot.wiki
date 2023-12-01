@@ -71,6 +71,7 @@ https://1drv.ms/p/s!ArdoWjULFOXLhMp7qtnWahVQP44cVw?e=nyV82t
 `I found this adventure comical. I will use it as a place marker for a bit but ChatGPT was worthless this time. `
 
 `[Just a quickie graphic for a slide](https://chat.openai.com/c/49c9cab2-b17f-4deb-a170-9aac900c0149)`
+`[Just a quickie graphic please](https://chat.openai.com/c/49c9cab2-b17f-4deb-a170-9aac900c0149)`
 
 `I think the second to last is the funniest.`
 
