@@ -55,4 +55,11 @@ https://1drv.ms/p/s!ArdoWjULFOXLhMp7qtnWahVQP44cVw?e=nyV82t
 
 [Slide show presented as .mp4](https://drive.google.com/file/d/1iSHDDqja3wXyuFs5P7PkyiOXOzVz6soL/view?usp=sharing)
 
+# BTW
+
+I found this adventure comical. I will use it as a place maker but ChatGPT was worthless on this. 
+
+[Just a quickie graphic for a slide](https://chat.openai.com/c/49c9cab2-b17f-4deb-a170-9aac900c0149)
+
+
 
