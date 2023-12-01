@@ -29,7 +29,7 @@ _`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone.
 
 We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud" and scale out.
 
-A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today: from media moguls,  to Small Business owners, to would be influencers 
+# A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today: from media moguls,  to Small Business owners, to would be influencers 
 
 These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
 
