@@ -29,23 +29,23 @@ _`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone.
 
 We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud" and scale out.
 
-## A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today: from media moguls,  to Small Business owners, to would be influencers 
+## A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today from: Media Moguls, to Small Business owners, and would be Influencers.  
 
 ### These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
 
 ## SIDEBAR
-`   The latest release of the Pi operating system BOOKWORM is imposing virtual environments be a part of their development environment going forward.`
-            `Materials in this area need to be developed regardless. `
+``   The latest release of the Pi operating system BOOKWORM is imposing virtual environments be a part of their development environment going forward.``
+            ``**_Materials in this area need to be developed regardless_**. ``
 
 
 
-## It's almost there  I Would love your help!
+## It's almost there  I Would love any help!
 
     
-**### Try this:**
+**### Testing, testing**
 
 This is a link to a CHATGPI session where I build out the envMPU to get the service running for the MPU6050
-        **I like the look but you would never get clear documentation this way. 
+        **I like the way it looks: but you would never get clear documentation this way. 
 
 [MPU_service build](https://chat.openai.com/share/28a28d03-78a7-4bf2-b4f7-5bb2e785aaa9)
 
