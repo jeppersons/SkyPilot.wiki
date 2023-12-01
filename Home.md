@@ -29,29 +29,28 @@ _`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone.
 
 We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud" and scale out.
 
-# A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today: from media moguls,  to Small Business owners, to would be influencers 
+## A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today: from media moguls,  to Small Business owners, to would be influencers 
 
-These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
+### These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
 
 
 ## It's almost there  I Would love your help!
 
     
-### Try this:
+**### Try this:**
 
-This is a link to CHATGPI a 
-session where I build out the envMPU to get the service running for the MPU6050
+This is a link to a CHATGPI session where I build out the envMPU to get the service running for the MPU6050
 
 [MPU_service build](https://chat.openai.com/share/28a28d03-78a7-4bf2-b4f7-5bb2e785aaa9)
 
-FYI:  I went back the next day, asked the session be used to write a script to deploy a new (GPS) chip, changed the names and it more or less worked.
+_FYI:  I went back the next day, asked the session be used to write a script to deploy a new (GPS) chip, changed the names and it more or less worked._
 
 [testing testing ](https://chat.openai.com/c/1089cb24-3241-4579-8525-822730cda140)
 
 
 ## Try this 
 
-### Here is where we are going  DROWNS AMD CLONES  (a PowerPoint test.)
+### Here is where we are going  DROWNS AND CLONES  (a PowerPoint test.)
 
 https://1drv.ms/p/s!ArdoWjULFOXLhMp7qtnWahVQP44cVw?e=nyV82t
 
