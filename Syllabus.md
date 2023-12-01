@@ -29,8 +29,9 @@ ANYWAY Once you up.   . . its all about 'Context'_ and_ 'Security'
 
 * Perform Services
 * Answer queries 
-* YOU CAN BE what you want to be
-* _`You can even be an ATARI v1.0   -----  forever -----   should you choose 
+* Your can be The 'APP' what you want to be
+`choose your environment, use the languages you want . . .anything you might need`
+`* _`You can even be an ATARI v1.0   _-----  forever ----- _  should you choose `
 
 # What the Internet Offers us
 
