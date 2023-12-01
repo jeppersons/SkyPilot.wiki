@@ -6,7 +6,7 @@ For now, I am in the development/information gathering period and this is going 
 and imagine once I figure it out- - -I'll need to start over: so this may be a temporary location. 
 
 ### Briefly
-Given three credit card sized/ educational computers and a mobile router, a lab is created to explore the various principles and challenges of cloud computing.  Individual devices establish themselves as services, and are self contained in 'virtual environments' or shells as they begin reporting back to a SQL instance. 
+Given three credit card sized/ educational computers and a mobile router (~$200), a lab is created to explore the various principles and challenges of cloud computing.  Individual devices establish themselves as services, and are self contained in 'virtual environments' or shells as they begin reporting back to a SQL instance. 
 
 The goal is to target this material to a STEM audience, at various age groups, and develop meaningful learning challenges within the environment. 
 
