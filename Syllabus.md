@@ -102,16 +102,14 @@ What is a Computer anyway?
     <<somehow work in visual of trying to get out of the shell in LawnMowerman>>
 [Pinging ports](https://www.imdb.com/video/vi4119789849/?ref_=nv_sr_srsg_2_tt_8_nm_0_q_lawnmower)
 
-# The Architecture
-## Client/Server? 
-* I’m just an old fart.  Don't let my say any of that
+<<John Gielgud from Rollerball--throw in some of that good bubble Memory>>
 
-<<John Gielgud from Rollerball and throw in some of that good bubble Memory>>
+
 ***
 
-Services as virtual machines 
+Services as Virtual Machines 
 * What services do we want?
-* What we’re selling  
+* What are selling?  
 
 -- SERVICES
    <<a video of an actual Gyroscope>>
@@ -124,7 +122,7 @@ Now digitize it
   PP on MPU6050
 [Test PP slides](https://1drv.ms/p/s!ArdoWjULFOXLhMsKhL1HOruvOoUqTg?e=skmO5j)
 
-FINALLY What are we all about
+FINALLY" This is what its all about!
 
 [Dusty PHONEs HOME](https://docs.google.com/spreadsheets/d/1hY114F_2LXuoNKVZf6MUA-bZq7KC2laW/edit?usp=sharing&ouid=103207292190813424298&rtpof=true&sd=true)
 
@@ -139,31 +137,31 @@ THE REGISTRIES
        GIT HUB
           [Linking the world together](https://youtu.be/mJ-qvsxPHpY?si=sHqXORjHmHVHF6QF)
            talk about building requiremnts.txt and how we use it. 
+### In Summary 
+* WHAT WE WHAT
+* WHAT WE CAN DO
 
-WHAT WE WHAT
+### Other topics
+* Features (or methods)
+* Transaction processing 
+* feeding the log file beast
+* bulk transfer – replication
+* Put on a BOW on it by saving your cursers 
+* Control our appearance and security.
 
-WHAT WE CAN DO
-
-Features (or methods)
-Transaction processing 
-feeding the log file beast
-bulk transfer – replication
-Put on a BOW on it by saving your cursers 
-Control our appearance and security.
-
-Call out the Hounds.
+### Call out the Hounds.
 * Clones and Scaling
 * Load balancing
 * Into the clouds 
 * Your Sandbox
 
-Overview of the Lab Environment 
+### Overview of the Lab Environment 
 Two Computers and a Router
      <<moving camera video of NED, DUSTY, LUCKY>>
 
 ## What's the goal here
 We need to have a clear picture of libraries and file structures -- if we are to port the right stuff to a new machine
-* NO more fudging!  (just adding libraries until the 'Not Found' errors go away)
+`* NO more fudging!  (just adding libraries until the 'Not Found' errors go away)`
 * Protocols, Web Services & buffering
 * The Security Shell, ports and firewalls
 Replicating folders, libraries, profiles
@@ -186,7 +184,7 @@ Meet our Cast of Characters
 
 ![the-three-amigos-thumb-1200w](https://github.com/jeppersons/SkyPilot/assets/21340984/baa5ba90-0b2a-44b9-bb3e-6028f8741410)
 
-> > > I use nick names for different concepts and and to develop the different roles they play.
+> > > I use nick names for different concepts and, to develop the different roles they play.
 
 > > > > **_Consider this as a primer for most of the other material _**
 > > > > ***
@@ -194,11 +192,9 @@ Meet our Cast of Characters
 
 KISS - Plug & Play ?
 * Devices with QWIIC connectors are used to avoid prototyping and wiring issues.  
-* That leaves you 16 pins (I only take four)
+* That leaves you 16 pins (I'm only taking four)
 * WE ARE JUST ABOUT DATA  
     * But I'm thinking we can port here to [PICO Bricks](https://youtu.be/MJG4vUXBX2Q?si=JP52H2MuzwX4qeeS)
-
-ALL WE JUST NEED IS TO HAVE OUR SERVICE 
 
 > > # PHONE HOME
 
