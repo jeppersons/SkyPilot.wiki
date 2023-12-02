@@ -52,3 +52,8 @@ OS this is fundamentally a support incident that needs to be fixed:
 But I was all exited realizing on the Apple interface for VNC it exposes the secutiry architecture: it's not on the windows verson 
 
 [SUPPORT INCIDENT :  BUG](https://clipchamp.com/watch/BZJ7V5PB8F4)
+
+
+[Dont think this will work]("C:\Users\jeppe\Downloads\IMG_0196.PNG")
+
+[CASE CLOSED  --- ITS CHIPCHAMP](https://clipchamp.com/watch/MEha8UsKzOi)
