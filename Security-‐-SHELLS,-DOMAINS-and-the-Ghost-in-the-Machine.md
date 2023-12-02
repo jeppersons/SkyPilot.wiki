@@ -46,3 +46,9 @@ One can navigate in the GUI, find it, look at the address  in the address line, 
 SIDE THOUGHTS 
 In certain age groups these could be homework assignments and test questions. 
 Or as a online questionnaire to re-enforce getting these decision points right and to confirm effectiveness of the presentation. 
+
+OS this is fundamentally a support incident that needs to be fixed:
+
+But I was all exited realizing on the Apple interface for VNC it exposes the secutiry architecture: it's not on the windows verson 
+
+[SUPPORT INCIDENT :  BUG](https://clipchamp.com/watch/BZJ7V5PB8F4)
