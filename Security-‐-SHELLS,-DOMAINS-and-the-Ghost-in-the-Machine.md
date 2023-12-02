@@ -53,7 +53,4 @@ But I was all exited realizing on the Apple interface for VNC it exposes the sec
 
 [SUPPORT INCIDENT :  BUG](https://clipchamp.com/watch/BZJ7V5PB8F4)
 
-
-[Dont think this will work]("C:\Users\jeppe\Downloads\IMG_0196.PNG")
-
-[CASE CLOSED  --- ITS CHIPCHAMP](https://clipchamp.com/watch/MEha8UsKzOi)
+CASE #1 CLOSED [CASE # 000000001 Closed*](https://clipchamp.com/watch/MEha8UsKzOi)
