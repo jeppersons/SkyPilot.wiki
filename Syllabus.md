@@ -61,6 +61,8 @@ NOTES:         Maybe with the CERN link, deconstruct an address like smtp://mail
 NOTES:  decompose an URL
   [Arnie](https://chat.openai.com/share/470af3c4-0045-423d-915b-ebedaf12854d)
 
+>>>>The "Emergence of Mozilla" (Netscape)--------
+
 
 **# # Here's What We’ve Built – The ISO Model**
 * The best minds of a generation 
