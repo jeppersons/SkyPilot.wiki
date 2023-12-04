@@ -54,3 +54,9 @@ But I was all exited realizing on the Apple interface for VNC it exposes the sec
 [SUPPORT INCIDENT :  BUG](https://clipchamp.com/watch/BZJ7V5PB8F4)
 
 CASE #1 CLOSED [CASE # 000000001 Closed*](https://clipchamp.com/watch/MEha8UsKzOi)
+
+
+
+ENIGMA - SEEDS & xxxx, 
+     - Bluetooth as an example
+     - 128 bit encription
