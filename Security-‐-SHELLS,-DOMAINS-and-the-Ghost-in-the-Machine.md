@@ -6,7 +6,9 @@ Whats in our names?
  Physical v. Virtual
 
 \ned\ghost\env_STATS\services\MCP
+
 dusty@ghost
+
 /media/BKUP
 
 Particular emphasis that in our story the ghost is the shell or specifically a firewall.
@@ -21,11 +23,13 @@ In the real world you hide any reference, but in our test\lab we leave it expose
 
 Because it is at the root of things it needs to be what we sign-on with
 
-In tern we create a SHELL or DOMAIN that is bascially in the 'Eye of the Storm'
-Where (hopefully) everything works and everything is accessable.
+In turn, we create a SHELL or DOMAIN that is bascially in the 'Eye of the Storm'
+Where (hopefully) everything works and everything is assessable.
 
 We will be focusing on virtual machines -or- environments 
-so we can then a given environment choose your
+
+then choose your working environment 
+
     env_
 
 and then set to work
