@@ -38,19 +38,23 @@ We explore File Structures, Security, Communication, Transport and logging, all 
            `**That speaks to the importance and relevance of these Materials**`
 
 
-## It's almost there  I Would love any help!
-
     
-**### Testing, testing**
+**NOW FOR SOME testing, testing**
 
-This is a link to a CHATGPI session where I build out the envMPU to get the service running for the MPU6050
-        **I like the way it looks: but you would never get clear documentation this way. 
+This is a link to a CHATGPI session where I build out the envMPU to get the service running for the MPU6050.
+The first task is to set-up this service.
+* Given CHATGPT can be caused to do step by step instructions that are generally pretty good, I thought I'd try it for some documentation.
+> * I like the way it looks: but you would never get clear documentation this way. 
 
 [MPU_service build](https://chat.openai.com/share/28a28d03-78a7-4bf2-b4f7-5bb2e785aaa9)
 
-_FYI:  I went back the next day, asked the session be used to write a script to deploy a new (GPS) chip, changed the names and it more or less worked._
+### **_BTW:**
+`  I went back the next day, asked the session be used to write a script to automate the deployment of a new service.
+**_**ADAFRUIT libraries are 'plug and play'**_**
 
-[testing testing ](https://chat.openai.com/c/1089cb24-3241-4579-8525-822730cda140)
+I attempted to deploy a (GPS) chip:  I changed the names and it more or less worked._`
+
+`[testing testing ](https://chat.openai.com/c/1089cb24-3241-4579-8525-822730cda140)`
 
 
 ## Try this 
