@@ -5,6 +5,8 @@
 ### Hardware Abstraction Layer                          SYN(one aspect of the Presentation Layer)
                      Acts to standardize what a given APP has to do to when exchanging data from a common device like a printer. 
                       Which in reality presents a wide array of differences. 
+                        THUS when printing, all the program need to know is I put my next line in this buffer, wait until it is 
+                          empty and then send a new line.  The 'driver' installed for that printer does the rest. 
 
 ### lucky                                               SYN(Production Environment)                
 
