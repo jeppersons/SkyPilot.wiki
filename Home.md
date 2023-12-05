@@ -34,9 +34,8 @@ We explore File Structures, Security, Communication, Transport and logging, all 
 ### These topics, covered conceptually, avoiding technical terminology, should appeal to a large audience 
 
 ## SIDEBAR
-``   The latest release of the Pi operating system BOOKWORM is imposing virtual environments be a part of their development environment going forward.``
-            ``**_Materials in this area need to be developed regardless_**. ``
-
+`The latest release of the Pi operating system BOOKWORM is imposing virtual environments be a part of their development environment going forward. `
+           `**That speaks to the importance and relevance of these Materials**`
 
 
 ## It's almost there  I Would love any help!
