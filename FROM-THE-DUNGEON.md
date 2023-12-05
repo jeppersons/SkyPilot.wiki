@@ -6,3 +6,7 @@ Projects to Stave-off those gray hairs
 
 Easter eggs? 
 [Security Violation? ](https://clipchamp.com/watch/GVBgZGSSpgA)
+
+A FIRST VISIT from the Dungeon Master 
+
+[Flask a fresh SD card](https://clipchamp.com/watch/wzhumdtSD8a)
