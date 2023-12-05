@@ -17,6 +17,11 @@ We actaully have to hide it from 'hackers' (-- most people and things) and that'
 [Dungeon Master says to burn SD](https://clipchamp.com/watch/wzhumdtSD8a)
 
 
+Screen capture using ClipChamp.  try this here and as an imbedded page test
+
+[Netflix Jr ](https://clipchamp.com/watch/ON20O7Reu20)
+
+
 
 IN the section on addressing and the whole \/  it would get great to have a quckie quiz to reinfoce the issues taught.  It would be even greater if the quiz was you have to get 3 right in each of 5 catagors type quiz. . . . and a race? 
 
