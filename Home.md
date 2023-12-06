@@ -27,6 +27,8 @@ _`Utilizing the same chip (the MPU6050 accelerometer), but moving it to a drone.
 
   > ###  Thus our three computers are "[The Three Amigos](https://www.imdb.com/title/tt0092086/?ref_=nv_sr_srsg_0_tt_8_nm_0_q_three%2520am)": Dusty, Lucky & Ned, and we discuss the services they need to supply to to meet our objectives.
 
+[Lucky's First Prototype](https://github.com/jeppersons/SkyPilot/wiki)
+
 We explore File Structures, Security, Communication, Transport and logging, all to meet the objective of creating an maintaining a object that would successfully port to "the cloud" and scale out.
 
 ## A working knowledge of how cloud computing actually works and how the technologies are interrelated is a fundamental skill in most professions today from: Media Moguls, to Small Business owners, and would be Influencers.  
