@@ -19,13 +19,18 @@ I named him HUGO
   
 
 
+OBJECT/ACTION
 
-ANYWAY Once you're up. . . its all about 'Context'_ and_ 'Security'
+An object has:
+ Properties
+ Context 
+
+. . . its all about 'Context' with has to be integrated with Security
 > > ### WHERE YOU ARE _
 > > ### WHAT YOU CAN SEE and, _
 > > ### WHAT YOU CAN DO_
 
-## Imagine You’re a Virtual Machine in the Cloud
+## Imagine You what to be a Virtual Machine in the Cloud
 
 * Perform Services
 * Answer queries 
@@ -39,8 +44,9 @@ ANYWAY Once you're up. . . its all about 'Context'_ and_ 'Security'
 *         --the breaking-up of UNIX into the 'baby bells' 
 * ROUTERS -- Packet routing
      Do I go this way or that?
-            What's the fastest
-                DataStreams probably do get broken up.  
+            What's the fastest route?
+                * DataStreams normally get broken up.  
+
 * Protocols
      What 'language' do I speak? 
 NOTES:         Maybe with the CERN link, deconstruct an address like smtp://mail.web.edu:5000/stuff
@@ -190,7 +196,7 @@ Meet our Cast of Characters
 
 > > > > **_Consider this as a primer for most of the other material _**
 > > > > ***
-
+[Lucky's First Prototype](https://photos.app.goo.gl/zgXvH2JkpXspKaqB6)
 
 KISS - Plug & Play ?
 * Devices with QWIIC connectors are used to avoid prototyping and wiring issues.  
