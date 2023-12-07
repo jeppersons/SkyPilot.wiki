@@ -1,7 +1,7 @@
 # WHAT WE DISCUSS
 `        Navigating the internet: addresses and how they evolved.  Hashes \ /, Protocols http:, domains .com. Setting Focus, security considerations. `
 
-<<Insert Class Video Here>>
+[Lesson #1](https://clipchamp.com/watch/txKQ33jZrRw)
 
 <<Supporting git libraries>>
 
@@ -27,8 +27,11 @@
 
 
 
-# RESOURCES
-[The Early Years in Silicon Valley](https://www.youtube.com/watch?v=g1P0r7nptyM&t=1048s)
-[A Great Primer on git - a Change management tool](https://www.youtube.com/watch?v=tRZGeaHPoaw&t=1211s)
+## # RESOURCES
+
+
+* [The Early Years in Silicon Valley](https://www.youtube.com/watch?v=g1P0r7nptyM&t=1048s)
+
+* [A Great Primer on git - a Change management tool](https://www.youtube.com/watch?v=tRZGeaHPoaw&t=1211s)
 
 
