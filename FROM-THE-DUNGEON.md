@@ -19,3 +19,7 @@ A FIRST VISIT from the Dungeon Master
 [GOOD INTRO ON USING GIT](https://www.youtube.com/watch?v=tRZGeaHPoaw&t=388s)
 
 [Laptop station test](https://clipchamp.com/watch/um79AJOXehG)
+
+
+
+[What's a firewall](https://clipchamp.com/watch/HkCSvzg1w7l)
