@@ -10,10 +10,8 @@ When I first started you had to first feed in the bootstrap tape
 
 [This was my First Computer a PDP 8](https://www.youtube.com/watch?v=_lH_f7doHZ8)
 
-I named him HUGO
-
 16,000,000 bits   8 bit words   2,500 possible object actions. . .period!
-                                               but any storage cuts into that
+                                               but remember. . . any use of storage cuts into that
  
      ACTUALLY THAT WAS A LOT THEN
   
@@ -69,6 +67,7 @@ NOTES:  decompose an URL
 
 >>>>The "Emergence of Mozilla" (Netscape)--------
 
+**_Don't forget shmoos, Futureshock and Silicon Snake Oil_**
 
 **# # Here's What We’ve Built – The ISO Model**
 * The best minds of a generation 
