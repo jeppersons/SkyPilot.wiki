@@ -3,6 +3,8 @@
 
 [Lesson #1](https://clipchamp.com/watch/txKQ33jZrRw)
 
+[Lesson #1 w/notes added](https://clipchamp.com/watch/txKQ33jZrRw)
+
 <<Supporting git libraries>>
 
 <<Drill Downs>>
