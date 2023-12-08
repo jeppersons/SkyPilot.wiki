@@ -8,7 +8,7 @@
    Phone Home (connect to a listening SQL occurrence) 
    Actually, send packets. . .  
    We can watch using the tools of our choice. 
-       .  ODBC connector in a spreadsheet of graphics packet.
+       .  ODBC connector in a spreadsheet of graphics package.  In our case MS Excel
 
 ## OUR LAB Log  
 Major	-- Categories - usually one per service
