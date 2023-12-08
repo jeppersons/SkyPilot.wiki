@@ -60,6 +60,13 @@ NOTES:         Maybe with the CERN link, deconstruct an address like smtp://mail
 
 * SIDs to CRYPTO
 
+Security tokens:  Our gateway to everything tracks back to the 
+
+[The Enigma Machine ](https://en.wikipedia.org/wiki/Enigma_machine)
+
+_**Blue tooth, encryption everything**_
+     * AND is all goes away if they ever get the Quantum Computer working. 
+
 ## CERN and Al Gore’s Internet
       A backgrounder on IP addressing, subnets, protocols and global influences 
 NOTES:  decompose an URL
