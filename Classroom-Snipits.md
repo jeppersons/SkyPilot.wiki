@@ -23,6 +23,12 @@ Screen capture using ClipChamp.  try this here and as an imbedded page test
 
 
 
-IN the section on addressing and the whole \/  it would get great to have a quckie quiz to reinfoce the issues taught.  It would be even greater if the quiz was you have to get 3 right in each of 5 catagors type quiz. . . . and a race? 
+In the section on addressing and the whole \/  it would get great to have a quickie quiz to re-enforce the issues taught.  It would be even greater if the quiz was you have to get 3 right in each of 5 categories type quiz. . . . and a race?
 
-If I were to get two banks of LED's on the rocket.  The first days homework might be to let them download the base code and program up patterns  1-20 2x10 10x2 
+If I were to get two banks of LED's on the rocket.  The first days homework might be to let them download the base code and program up patterns  1-20 2x10 10x2 run against functions like random number generators etc. 
+
+
+
+The drone we build is akin to this
+
+[Drone Assembly](https://www.instructables.com/3D-Printed-Drone/)
