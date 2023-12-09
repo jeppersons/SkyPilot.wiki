@@ -5,8 +5,8 @@ Projects to Stave-off those gray hairs
 `ADD: Consider sub-netting in a classroom environment`
 
 ### Easter eggs? 
-[Security Violation? ](https://clipchamp.com/watch/GVBgZGSSpgA)
-[PORTS & the FIREWALL](https://clipchamp.com/watch/HkCSvzg1w7l)
+* [Security Violation? ](https://clipchamp.com/watch/GVBgZGSSpgA)
+* [PORTS & the FIREWALL](https://clipchamp.com/watch/HkCSvzg1w7l)
 
 ### A FIRST VISIT from the Dungeon Master 
 
