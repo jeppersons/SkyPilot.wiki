@@ -2,12 +2,21 @@
   ### Dude-The raw starting boot disk for DUSTY & LUCKY
     64 bit OS, I2c,SSH,networking configured, Remote Desktop working, STATS service running. . .boots as ghost
 
-  ### Ned-The raw starting boot disk for NED
+  ### Ned-Fully Configured 
     64 bit OS, I2c,SSH,networking configured, Remote Desktop working, STATS service running. . .
     MariaDB configured where data and log files propagate on SD
 
    <<Further Build instructions>> 
- 
+   ### Dusty-Fully Configured 
+   ### Lucky-Fully Configured
+
+Environments, Services, Virtual Machines  (githib pulls)
+### * envSTATS
+### * envMPU
+### * envGPS
+### * envBMP
+### * envLED
+
 
 # CLASS MATERIALS
 ## LAB: LED Service
