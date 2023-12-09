@@ -4,12 +4,13 @@ Projects to Stave-off those gray hairs
 
 `ADD: Consider sub-netting in a classroom environment`
 
-Easter eggs? 
+### Easter eggs? 
 [Security Violation? ](https://clipchamp.com/watch/GVBgZGSSpgA)
+[PORTS & the FIREWALL](https://clipchamp.com/watch/HkCSvzg1w7l)
 
-A FIRST VISIT from the Dungeon Master 
+### A FIRST VISIT from the Dungeon Master 
 
-[Flask a fresh SD card](https://clipchamp.com/watch/wzhumdtSD8a)
+[Flash a fresh SD card](https://clipchamp.com/watch/wzhumdtSD8a)
 
 
 [Flash SD Card II](https://clipchamp.com/watch/wzhumdtSD8a)
@@ -19,7 +20,3 @@ A FIRST VISIT from the Dungeon Master
 [GOOD INTRO ON USING GIT](https://www.youtube.com/watch?v=tRZGeaHPoaw&t=388s)
 
 [Laptop station test](https://clipchamp.com/watch/um79AJOXehG)
-
-
-
-[What's a firewall](https://clipchamp.com/watch/HkCSvzg1w7l)
