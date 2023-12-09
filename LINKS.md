@@ -23,8 +23,11 @@ Environments, Services, Virtual Machines  (githib pulls)
         Examples of FOR WHILE loops exercising 3 dimensional thinking.
 
         ### Backgrounders on 
-          **FORTRAN, PASCAL (ADA?)** and multidimensional programming
-                           (my FOCAL story?)     
-          **CALCULUS** type - concept of integrals . . . maybe sample a SIGN curve?
+* FORTRAN, PASCAL (ADA?) and multidimensional programming and their evolution into CGI and Game-spaces
+                   (my FOCAL story?)
+     
+* CALCULUS type - concept of integrals . . . maybe sample a SIGN curve?
 
-`      ****This sets the stage for how one might control the array of drones in the last demo.  `        
+`      ****This sets the stage for how one might control the array of drones in the last demo.  ` 
+       
+Download for LED 20 Light simulator 
