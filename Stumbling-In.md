@@ -2,6 +2,8 @@
 
 ## Backgrounders - 
 
+Overview of the [Virtual Environment](https://clipchamp.com/watch/3bTxe3IZhDm)
+
 ### Can't tell the players without a program
     NED, DUSTY, LUCKY, GHOST, MCP, 3CPO, . . .
            what they represent & the roles they play
