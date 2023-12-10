@@ -35,6 +35,11 @@ Timestamp    -- when it happened
 ## LAB/HOMEWORK assignment 
 Give them the shell of programing the 20 lights.
 Touch on FOR WHILE loops with code in commented out examples.
+
+Want to explore multi-dimensional solutions.  and suggest FORTRAN<PASCAL . . . evolved in to CGI & Game Spaces
+           --and to deliver suggested resources for those wishing to explore more  
+
+Would be great if we had a simulator published as a web service 
   
 ## THE BIG EVENT
 
