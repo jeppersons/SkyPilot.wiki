@@ -8,7 +8,7 @@ IP Address allocations
 
 
 ## FILLERS
-THREE AMEGOS - Opening Song - We are the Three Amigos        ~2 min
+[THREE AMEGOS - Opening Song - We are the Three Amigos](https://www.youtube.com/watch?v=RolAQMtUjMY)     ~2 min
 [THREE AMEGOS - My Little Buttercup](https://www.youtube.com/watch?v=T6wetejGqh0)      ~3 min
 [THREE AMEGOS  - Singing  Bush](https://www.youtube.com/watch?v=e9vPvHO8Kp4)
 THREE AMEGOS - What is a Plethora                            ~3 min 
