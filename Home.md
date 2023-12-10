@@ -61,6 +61,8 @@ I attempted to deploy a (GPS) chip:  I changed the names and it more or less wor
 
 ## Try this 
 
+Overview of Virtual environment [THE SHELL](https://clipchamp.com/watch/3bTxe3IZhDm)
+
 ### Here is where we are going  DROWNS AND CLONES  (a PowerPoint test.)
 
 https://1drv.ms/p/s!ArdoWjULFOXLhMp7qtnWahVQP44cVw?e=nyV82t
