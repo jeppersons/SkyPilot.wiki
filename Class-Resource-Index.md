@@ -8,14 +8,14 @@ IP Address allocations
 
 
 ## FILLERS
-[THREE AMEGOS - Opening Song - We are the Three Amigos](https://www.youtube.com/watch?v=RolAQMtUjMY)     ~2 min
-[THREE AMEGOS - My Little Buttercup](https://www.youtube.com/watch?v=T6wetejGqh0)      ~3 min
-[THREE AMEGOS  - Singing  Bush](https://www.youtube.com/watch?v=e9vPvHO8Kp4)
-THREE AMEGOS - What is a Plethora                            ~3 min 
-[THREE AMEGOS - Dusty's Canteen](https://www.youtube.com/watch?v=L08fJmbHcPo)
-THREE AMEGOS - We are going to have to use our brains        ~1 min
-THREE AMEGOS - El Guapo shoots a hat                         ~1 min
-THREE AMEGOS - WE CAN SEW                                    ~1 min
+* [THREE AMEGOS - Opening Song - We are the Three Amigos](https://www.youtube.com/watch?v=RolAQMtUjMY)     ~2 min
+* [THREE AMEGOS - My Little Buttercup](https://www.youtube.com/watch?v=T6wetejGqh0)      ~3 min
+* [THREE AMEGOS  - Singing  Bush](https://www.youtube.com/watch?v=e9vPvHO8Kp4)
+* THREE AMEGOS - What is a Plethora                            ~3 min 
+* [THREE AMEGOS - Dusty's Canteen](https://www.youtube.com/watch?v=L08fJmbHcPo)
+* THREE AMEGOS - We are going to have to use our brains        ~1 min
+* THREE AMEGOS - El Guapo shoots a hat                         ~1 min
+* THREE AMEGOS - WE CAN SEW                                    ~1 min
 
 
 
