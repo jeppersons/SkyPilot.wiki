@@ -1,8 +1,8 @@
 # KEY SLIDES
-[SHELL OVERVIEW](https://clipchamp.com/watch/3bTxe3IZhDm)
-ISO MODEL
-SIDS & Encryption
-IP Address allocations 
+* [SHELL OVERVIEW](https://clipchamp.com/watch/3bTxe3IZhDm)
+* ISO MODEL
+* SIDS & Encryption
+* IP Address allocations 
 
 
 
