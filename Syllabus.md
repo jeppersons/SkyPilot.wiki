@@ -64,6 +64,8 @@ Security tokens:  Our gateway to everything tracks back to the
 
 [The Enigma Machine ](https://en.wikipedia.org/wiki/Enigma_machine)
 
+>>>>Develop how this methodology is still our best solution>>> 
+
 _**Blue tooth, encryption, crypto . . . everything**_
      * AND is all goes away if they ever get the Quantum Computer working. 
 
