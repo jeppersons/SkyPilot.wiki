@@ -1,0 +1,18 @@
+# KEY SLIDES
+[SHELL OVERVIEW](https://clipchamp.com/watch/3bTxe3IZhDm)
+
+
+
+#FILLERS
+THREE AMEGOS - Opening Song - We are the Three Amigos        ~2 min
+THREE AMEGOS - My Little Buttercup                           ~3 min
+THREE AMEGOS - What is a Plethora                            ~3 min 
+THREE AMEGOS - Dusty's Canteen                               ~1 min 
+THREE AMEGOS - We are going to have to use our brains        ~1 min
+THREE AMEGOS - El Guapo shoots a hat                         ~1 min
+THREE AMEGOS - WE CAN SEW                                    ~1 min
+
+
+
+
+STAR TREK - Displays two dimensional thinking.              ~2 min
