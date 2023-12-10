@@ -12,7 +12,7 @@ IP Address allocations
 * THREE AMEGOS - My Little Buttercup                           ~3 min
 [THREE AMEGOS - My Little Buttercup](https://www.youtube.com/watch?v=T6wetejGqh0)
 * THREE AMEGOS - What is a Plethora                            ~3 min 
-* THREE AMEGOS - Dusty's Canteen                               ~1 min 
+[THREE AMEGOS - Dusty's Canteen](https://www.youtube.com/watch?v=L08fJmbHcPo)
 * THREE AMEGOS - We are going to have to use our brains        ~1 min
 * THREE AMEGOS - El Guapo shoots a hat                         ~1 min
 * THREE AMEGOS - WE CAN SEW                                    ~1 min
