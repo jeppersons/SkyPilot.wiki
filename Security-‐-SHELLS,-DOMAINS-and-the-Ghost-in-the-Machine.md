@@ -23,10 +23,13 @@ In the real world you hide any reference, but in our test\lab we leave it expose
 
 Because it is at the root of things it needs to be what we sign-on with
 
-In turn, we create a SHELL or DOMAIN that is bascially in the 'Eye of the Storm'
+In turn, we create a SHELL or DOMAIN that is basically in the 'Eye of the Storm'
 Where (hopefully) everything works and everything is assessable.
 
 We will be focusing on virtual machines -or- environments 
+
+
+[Describe the Shell](https://clipchamp.com/watch/3bTxe3IZhDm)
 
 then choose your working environment 
 
@@ -61,6 +64,7 @@ CASE #1 CLOSED [CASE # 000000001 Closed*](https://clipchamp.com/watch/MEha8UsKzO
 
 
 
-ENIGMA - SEEDS & xxxx, 
+**ENIGMA - The KERNAL and the SEED **
      - Bluetooth as an example
-     - 128 bit encription
+     - 128 bit encryption
+
