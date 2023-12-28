@@ -2,11 +2,13 @@
 * [SHELL OVERVIEW](https://clipchamp.com/watch/3bTxe3IZhDm)
 * ISO MODEL
 * SIDS & Encryption
-[Covers the topics quickly](https://youtu.be/jhXCTbFnK8o?si=Kqou0NzMvxlOn-8K)
+
+_* [Good Overview](https://youtu.be/jhXCTbFnK8o?si=Kqou0NzMvxlOn-8K)_
+
 * IP Address allocations 
 
 
-
+[PBS Crash Course](https://youtu.be/O5nskjZ_GoI?si=CBYc_agB9psCdLRJ)
 
 ## FILLERS
 * [THREE AMEGOS - Opening Song - We are the Three Amigos](https://www.youtube.com/watch?v=RolAQMtUjMY)     ~2 min
