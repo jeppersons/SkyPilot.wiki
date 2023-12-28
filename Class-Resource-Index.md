@@ -2,6 +2,7 @@
 * [SHELL OVERVIEW](https://clipchamp.com/watch/3bTxe3IZhDm)
 * ISO MODEL
 * SIDS & Encryption
+[Covers the topics quickly](https://youtu.be/jhXCTbFnK8o?si=Kqou0NzMvxlOn-8K)
 * IP Address allocations 
 
 
