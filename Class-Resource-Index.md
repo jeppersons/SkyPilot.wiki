@@ -3,12 +3,14 @@
 * ISO MODEL
 * SIDS & Encryption
 
+[PBS Crash Course](https://youtu.be/O5nskjZ_GoI?si=CBYc_agB9psCdLRJ)
+
 _* [Good Overview](https://youtu.be/jhXCTbFnK8o?si=Kqou0NzMvxlOn-8K)_
 
 * IP Address allocations 
 
+[UNIX Backgrounder](https://www.youtube.com/watch?v=HADp3emVABg&t=30s)
 
-[PBS Crash Course](https://youtu.be/O5nskjZ_GoI?si=CBYc_agB9psCdLRJ)
 
 ## FILLERS
 * [THREE AMEGOS - Opening Song - We are the Three Amigos](https://www.youtube.com/watch?v=RolAQMtUjMY)     ~2 min
