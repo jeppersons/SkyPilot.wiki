@@ -32,4 +32,4 @@ _* [Good Overview](https://youtu.be/jhXCTbFnK8o?si=Kqou0NzMvxlOn-8K)_
 
 * STAR TREK - Displays two dimensional thinking.              ~2 min
 
-[WIN95 Clipit @1:10?](https://youtu.be/_JzfROUDsK0?si=kovYvGfaSPeyPlsM)
+[Clippy](https://www.youtube.com/watch?v=swT_YMjU7B8)
