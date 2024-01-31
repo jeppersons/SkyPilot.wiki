@@ -68,3 +68,13 @@ CASE #1 CLOSED [CASE # 000000001 Closed*](https://clipchamp.com/watch/MEha8UsKzO
      - Bluetooth as an example
      - 128 bit encryption
 
+
+SHORT LESSIONS ON 
+
+Vertical vs Horizontal database structures
+     Tables vs logs
+
+
+
+
+
