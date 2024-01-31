@@ -75,6 +75,12 @@ Vertical vs Horizontal database structures
      Tables vs logs
 
 
-
+How Interconnected we are to our SIDS
+    --- A HORROR STORY
+            I mean armiture? is right in the next valley over
+               The value of the Google SID  
+          SHOW Heat Maps, Stack Analysis
+               google tracking? 
+                  Graph Taylor Swift see the grammy's the superbowl ?  
 
 
