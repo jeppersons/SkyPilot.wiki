@@ -1,9 +1,3 @@
-A real live demo  
-
-[LOOK no Wires](https://drive.google.com/uc?id=1t-izqKF6GT3iQBp0yI416IrJN9NVAYmn&export=download)
-
-
-
 Lucky comes in at 361 grams including parachute and engine. 
 
 [Lucky's First Prototype](https://clipchamp.com/watch/dDSwKTwGhRP)
@@ -17,3 +11,8 @@ Lucky comes in at 361 grams including parachute and engine.
      ---We are now the THREE AMEGOS
 
 [Lucky is up and running @ 235 grams](https://photos.app.goo.gl/cYrFG8UpsgKNVg7U7)
+
+A real live demo  
+
+[LOOK no Wires](https://drive.google.com/uc?id=1t-izqKF6GT3iQBp0yI416IrJN9NVAYmn&export=download)
+
