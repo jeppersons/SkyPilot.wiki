@@ -16,3 +16,8 @@ A real live demo
 
 [LOOK no Wires](https://drive.google.com/uc?id=1t-izqKF6GT3iQBp0yI416IrJN9NVAYmn&export=download)
 
+
+[Communications during failover w/MQTT](https://drive.google.com/uc?id=14SzKmdR1-XM8haXSTrxqWRvlW8G4RZ9O&export=download)
+
+
+
