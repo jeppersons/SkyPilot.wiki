@@ -16,8 +16,4 @@ A real live demo
 
 [LOOK no Wires](https://drive.google.com/uc?id=1t-izqKF6GT3iQBp0yI416IrJN9NVAYmn&export=download)
 
-
-[Test Video clip __ failover test ](https://drive.google.com/file/d/15eL9zAv-htHYzQxZ03noWmP_2H2PhnNk/view?usp=drive_link)
-
-
-
+[TEST Clip - Failover test ](https://drive.google.com/uc?id=1E8a2R4Yg4z2h8TyUQ1weJtsPFWs53i--&export=download)
