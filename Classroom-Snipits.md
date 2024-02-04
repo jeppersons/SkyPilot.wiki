@@ -16,6 +16,8 @@ We actaully have to hide it from 'hackers' (-- most people and things) and that'
 
 [Dungeon Master says to burn SD](https://clipchamp.com/watch/wzhumdtSD8a)
 
+[Test Clip - Failover testing](https://drive.google.com/file/d/15eL9zAv-htHYzQxZ03noWmP_2H2PhnNk/view?usp=drive_link)
+
 
 Screen capture using ClipChamp.  try this here and as an imbedded page test
 
