@@ -1,6 +1,7 @@
 # KEY SLIDES
 * [SHELL OVERVIEW](https://clipchamp.com/watch/3bTxe3IZhDm)
 * ISO MODEL
+[ISO intro](https://drive.google.com/uc?id=1RRKqZ93r1zI_wq1x6bpHybnnQyQ9daZQ&export=download)
 * SIDS & Encryption
 
 [PBS Crash Course](https://youtu.be/O5nskjZ_GoI?si=CBYc_agB9psCdLRJ)
