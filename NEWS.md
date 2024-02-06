@@ -18,4 +18,4 @@ A real live demo
 
 [TEST CLIP Failover test](https://drive.google.com/uc?id=1Teh5NoThpAamz35z6BvhX5akhBVaxMCo&export=download)
 
-[BLUETOOTH](https://drive.google.com/uc?id=1ORP0HVVZEU4NNNu2itDHBdDpjD5MkMbI&export=download)
+[BLUETOOTH](https://drive.google.com/uc?id=1GKw_Cv9zP39dRqQb066pCH8R86YZeIMJ&export=download)
