@@ -10,11 +10,14 @@ We actaully have to hide it from 'hackers' (-- most people and things) and that'
 
  [GHOST - Profiles and File Structures](https://clipchamp.com/watch/fiGFRAV0jng)
 
- This implemetion of a naming/file struture means we have to act even as we are flashing a new disk 
+ This implementation of a naming/file structure means we have to act even as we are flashing a new disk 
 
 [On Flashing a new SD](https://clipchamp.com/watch/DAM9gFaPHrh)
 
 [Dungeon Master says to burn SD](https://clipchamp.com/watch/wzhumdtSD8a)
+
+[BLUETOOTH](https://drive.google.com/uc?id=1ORP0HVVZEU4NNNu2itDHBdDpjD5MkMbI&export=download)
+
 
 [Test Clip - Failover testing](https://drive.google.com/file/d/15eL9zAv-htHYzQxZ03noWmP_2H2PhnNk/view?usp=drive_link)
 
