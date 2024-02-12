@@ -60,8 +60,8 @@ NAT
 
 
 ## Support Links
-[A target Approach: Good use of graphics ](https://www.youtube.com/watch?v=PLVCscCY4xI) 
-[Algorithms - Choose your own adventure.](https://www.youtube.com/watch?v=-ZS_zFg4w5k) 
-[PBS Crash Course Cryptography](https://www.youtube.com/watch?v=jhXCTbFnK8o&list=PLGKvs0SEMUq7XhdFAMFowpx9evyKnU-dm&index=16&t=30s)
-[PBS Crash Course Enigma and Robert Turing](https://www.youtube.com/watch?v=7TycxwFmdB0)
-[History Guy – Hacking an Early History](https://www.youtube.com/watch?v=B9cnHGT0Aao&list=WL&index=3)
+* [A target Approach: Good use of graphics ](https://www.youtube.com/watch?v=PLVCscCY4xI) 
+* [Algorithms - Choose your own adventure.](https://www.youtube.com/watch?v=-ZS_zFg4w5k) 
+* [PBS Crash Course Cryptography](https://www.youtube.com/watch?v=jhXCTbFnK8o&list=PLGKvs0SEMUq7XhdFAMFowpx9evyKnU-dm&index=16&t=30s)
+* [PBS Crash Course Enigma and Robert Turing](https://www.youtube.com/watch?v=7TycxwFmdB0)
+* [History Guy – Hacking an Early History](https://www.youtube.com/watch?v=B9cnHGT0Aao&list=WL&index=3)
