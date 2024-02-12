@@ -2,14 +2,14 @@
 # `<Insert video here!>`
 ### WHEN THE WORLD SET THE INITIAL STANDARDS FOR THE INTERNET THEY WERE IN A WORLD WHERE THEY WERE TRYING TO SOLVE THE PROBLEM FOR A TOTAL OF 30,000 COMPUTERS. NEEDLESS TO SAY, THE DESIGN WAS SHORT SIDED.
 ## In this session we discuss
-## 	IP addressing and how it is used.
-## 		Routing
-## 		Geolocation
-## 		Special Use Addressing
-## 			10.0.0.1, 127.0.0.1, 192.168.x.x 
-## 		IP Masking and subnetting
-## 	IPv4, IPv6, MAC Addressing
-## 	Ports, NAT, Firewalls
+* ## 	IP addressing and how it is used.
+* ## 		Routing
+* ## 		Geolocation
+* ## 		Special Use Addressing
+* ## 			10.0.0.1, 127.0.0.1, 192.168.x.x 
+* ## 		IP Masking and subnetting
+* ## 	IPv4, IPv6, MAC Addressing
+* ## 	Ports, NAT, Firewalls
 
 
 ## In 1981 the Internet Engineering Task Force (IETF) established IP standards
