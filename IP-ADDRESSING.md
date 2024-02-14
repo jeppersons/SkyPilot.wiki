@@ -1,6 +1,9 @@
 # `# IP ADDRESSES`
-# `<Insert video here!>`
+
+[TCP/IP - First Draft](https://drive.google.com/uc?id=1gPdS0GW0UkHDJWm8YmYiTJN6xJolgzAv&export=download)
+
 ### WHEN THE WORLD SET THE INITIAL STANDARDS FOR THE INTERNET THEY WERE IN A WORLD WHERE THEY WERE TRYING TO SOLVE THE PROBLEM FOR A TOTAL OF 30,000 COMPUTERS. NEEDLESS TO SAY, THE DESIGN WAS SHORT SIDED.
+
 ## In this session we discuss
 * ## 	IP addressing and how it is used.
 * ## 		Routing
