@@ -2,6 +2,7 @@
 A series of short TicTock type videos < 10 mins that quickly cover a given subject area at a level of detail above the target audience to fill in the gaps for those how want to know more that is covered in the regular material.
 
 IP Addresses
+[TCP/IP - 1st Draft](https://drive.google.com/uc?id=1gPdS0GW0UkHDJWm8YmYiTJN6xJolgzAv&export=download)
 Focus on the ‘shortcomings’ of the original design and the various solutions that were then employed. Covers DNS, IPv4, IPV6, NAT, Firewalls
 Utilizing PING, tracert, IPLookups, whois 
   Security Tokens
