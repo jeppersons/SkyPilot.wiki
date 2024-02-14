@@ -18,4 +18,9 @@ A real live demo
 
 [TEST CLIP Failover test](https://drive.google.com/uc?id=1Teh5NoThpAamz35z6BvhX5akhBVaxMCo&export=download)
 
+ISOBackgrounders  
+     Rough drafts of initial support materials 
+
 [BLUETOOTH](https://drive.google.com/uc?id=1GKw_Cv9zP39dRqQb066pCH8R86YZeIMJ&export=download)
+
+[TCP/IP](https://drive.google.com/uc?id=1gPdS0GW0UkHDJWm8YmYiTJN6xJolgzAv&export=download)
