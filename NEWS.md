@@ -23,4 +23,4 @@ ISOBackgrounders
 
 [BLUETOOTH](https://drive.google.com/uc?id=1GKw_Cv9zP39dRqQb066pCH8R86YZeIMJ&export=download)
 
-[TCP/IP](https://drive.google.com/uc?id=1gPdS0GW0UkHDJWm8YmYiTJN6xJolgzAv&export=download)
+[TCP/IP - First Draft](https://www.youtube.com/watch?v=N-toK9q1oFg)
