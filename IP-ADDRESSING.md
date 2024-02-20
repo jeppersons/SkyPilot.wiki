@@ -2,6 +2,8 @@
 
 [TCP/IP - First Draft](https://www.youtube.com/watch?v=N-toK9q1oFg)
 
+[TCP/IP - Second Draft](https://www.youtube.com/watch?v=u7SW-9MZ1JQ)
+
 ### WHEN THE WORLD SET THE INITIAL STANDARDS FOR THE INTERNET THEY WERE IN A WORLD WHERE THEY WERE TRYING TO SOLVE THE PROBLEM FOR A TOTAL OF 30,000 COMPUTERS. NEEDLESS TO SAY, THE DESIGN WAS SHORT SIDED.
 
 ## In this session we discuss
