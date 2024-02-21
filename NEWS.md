@@ -24,3 +24,5 @@ ISOBackgrounders
 [BLUETOOTH](https://drive.google.com/uc?id=1GKw_Cv9zP39dRqQb066pCH8R86YZeIMJ&export=download)
 
 [OSI - TCP/IP First Draft](https://www.youtube.com/watch?v=u7SW-9MZ1JQ)
+
+[TCP/IP - Second Draft](https://www.youtube.com/watch?v=BkRaUaONXDs&t=329s)
