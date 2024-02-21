@@ -7,7 +7,7 @@ A series of short videos < 20 mins that quickly cover a given subject area at a 
 
 * [TCP/IP - First Draft](https://www.youtube.com/watch?v=N-toK9q1oFg)
 
-* [TCP/IP Second Draft](https://www.youtube.com/watch?v=u7SW-9MZ1JQ)
+[TCP/IP - Second Draft](https://www.youtube.com/watch?v=BkRaUaONXDs&t=329s)
 
 Historical overview of the development of IP addressing with a focus on the ‘shortcomings’ of the original design, and the various steps taken to  address the explosion of the internet to where we are today.
 
