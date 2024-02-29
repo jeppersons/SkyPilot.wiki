@@ -1,5 +1,8 @@
 **# `Welcome to the SkyPilot Wiki!**
 
+THE EFFORT HAS SHIFTED TOWARD
+[TECH SUPPORT FOR BOOMERS](https://www.youtube.com/channel/UCCT3WyrfpfvWIFOCmVjCODA)
+
 This is my attempt to develop a resource in support of the development of a lab environment for teaching:  networking, security and cloud computing using Raspberry PIs.
 
 For now, I am in the development/information gathering period and this is going to be mostly bookmarks and roughed-in ideas.  I am unfamiliar with git 
